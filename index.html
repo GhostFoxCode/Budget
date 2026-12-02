@@ -882,11 +882,12 @@ function commun(ym){
   return {p, tot, e, txt};
 }
 
+// Projections des règlements de charges communes sur les 5 prochains mois (le 12 de chaque mois)
 function projections(uid, hingga, seulementNonCoche = false){
   if (seulementNonCoche) return [];
   const users = normaliserUsers(S.users);
   const n = new Date(), r = [];
-  for (let i = 1; i <= 2; i++){
+  for (let i = 1; i <= 5; i++){
     const ym = iso(new Date(n.getFullYear(), n.getMonth()+i, 1)).slice(0,7), d = ym+'-12';
     if (d > hingga || S.ops.some(o => o.reg === ym)) continue;
     const c = commun(ym); if (Math.abs(c.e) < .005) continue;
@@ -1064,7 +1065,6 @@ function synthese(t){
   
   $('prev').innerHTML = prev('Mois en cours', moisEnCoursNom, mini(U, t.slice(0,7))) + prev('Mois suivant', moisSuivantNom, mini(U, suiv));
   
-  // Inclut les opérations du mois en cours jusqu'à la fin du mois (ex: règlement validé le 12)
   $('dern').innerHTML = mouvementsTheoriques(U, finMois).sort((a, b) => b.d.localeCompare(a.d) || b.m - a.m).slice(0, 10).map(x => ligne(x, undefined, false)).join('') || '<p class="mu" style="text-align:center">Aucune opération</p>';
   
   const reg = S.ops.find(o => o.reg === M), b = $('eqBadge');
