@@ -218,7 +218,7 @@ summary{font-weight:600;cursor:pointer;color:var(--text);font-size:.85rem;outlin
   <button class="nav-item active" id="nav-synth" onclick="T='synth';rendre()"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 10h2v7H7zm4-3h2v10h-2zm4 6h2v4h-2z"/></svg>Synthèse</button>
   <button class="nav-item" id="nav-detail" onclick="T='detail';rendre()"><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>Détail</button>
   <button class="nav-item" id="nav-epargne" onclick="T='epargne';rendre()"><svg viewBox="0 0 24 24"><rect x="8" y="2.6" width="8" height="3.2" rx="1.2"/><rect x="5.2" y="5.4" width="13.6" height="16" rx="4"/><rect x="9.6" y="3.8" width="4.8" height="1" rx=".5" fill="#0f172a"/><text x="12" y="17.6" font-size="10.5" font-weight="800" text-anchor="middle" fill="#0f172a">€</text></svg>Épargne</button>
-  <button class="nav-item" id="nav-options" onclick="gererClicOptions()"><svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c-.5.38-1.03.7-1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c-.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6-3.6z"/></svg>Options</button>
+  <button class="nav-item" id="nav-options" onclick="gererClicOptions()"><svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c-.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6-3.6z"/></svg>Options</button>
  </nav>
 </div>
 
@@ -264,6 +264,7 @@ summary{font-weight:600;cursor:pointer;color:var(--text);font-size:.85rem;outlin
   <button class="btn-primary" onclick="validerReg()">Valider le règlement</button>
   <button class="btn-primary btn-ghost" onclick="annulerReg()">Annuler le règlement</button></div>
 </div></div>
+
 <!-- MODAL OPÉRATION LIVRET -->
 <div id="m-mvt" class="modal hidden"><div class="modal-content">
  <div style="display:flex;justify-content:space-between;align-items:center"><h3 id="v-t" style="font-size:1.05rem">Ajouter une opération</h3><button class="del-btn" onclick="fermer('m-mvt')">✕</button></div>
@@ -309,6 +310,9 @@ const SB_KEY = 'sb_publishable_x3D526hO0y-6584s5Z26ZQ_E8hrDFRj';
 const SHARED_KEY = 'shared_budget';
 const supabaseClient = window.supabase.createClient(SB_URL, SB_KEY);
 
+const KEVIN_ID = '2899de9f-a408-419b-aee1-c5f26980f2b4';
+const PRESCILLIA_ID = 'e0e5c93a-8b81-432d-9481-9b6d85918ba0';
+
 // Clés de stockage local (sauvegarde, copie de référence, version cloud, modifications non envoyées)
 const LS_LOCAL = 'mon_budget_local_data';
 const LS_BASE  = 'mon_budget_base';
@@ -317,8 +321,8 @@ const LS_DIRTY = 'mon_budget_dirty';
 
 const vide = () => ({
   users: [
-    { id: '2899de9f-a408-419b-aee1-c5f26980f2b4', nom: 'Kévin', init: 0 },
-    { id: 'e0e5c93a-8b81-432d-9481-9b6d85918ba0', nom: 'Prescillia', init: 0 }
+    { id: KEVIN_ID, nom: 'Kévin', init: 0 },
+    { id: PRESCILLIA_ID, nom: 'Prescillia', init: 0 }
   ],
   ops: [],
   regles: [],
@@ -326,7 +330,7 @@ const vide = () => ({
   mvtLivrets: []
 });
 
-let S = vide(), U = '2899de9f-a408-419b-aee1-c5f26980f2b4', T = 'synth', M = '', ED = '', ET = -1, ETID = '', RM = '', ROWS = {};
+let S = vide(), U = KEVIN_ID, T = 'synth', M = '', ED = '', ET = -1, ETID = '', RM = '', ROWS = {};
 const F = {deb:1, cre:1, men:1, pon:1, com:1, roll:1, eq:0};
 let isAdmin = false;
 let titleClickCount = 0;
@@ -334,17 +338,17 @@ let titleClickTimer = null;
 let reinitClickCount = 0;
 
 // --- Livrets d'épargne ---
-let EL = '', EV = '', LV = '';   // livret / opération / livret édité dans les fenêtres
-let OUV = {};                    // livrets dépliés dans l'onglet Épargne
+let EL = '', EV = '', LV = '';
+let OUV = {};
 
 // --- État de synchronisation (anti-écrasement) ---
-let REV = parseInt(localStorage.getItem(LS_REV) || '0', 10) || 0;   // dernière version cloud connue
-let BASE = null;                                                      // dernier état cloud connu (copie de référence)
+let REV = parseInt(localStorage.getItem(LS_REV) || '0', 10) || 0;
+let BASE = null;
 try { const b = localStorage.getItem(LS_BASE); if (b) BASE = JSON.parse(b); } catch(e) { BASE = null; }
-let DIRTY = localStorage.getItem(LS_DIRTY) === '1';                  // modifications locales pas encore envoyées
-let SYNC_P = null;                                                    // synchronisation en cours (promesse)
-let RESYNC = false;                                                   // une nouvelle passe est demandée
-let LOADED = false;                                                   // sauvegarde locale déjà chargée
+let DIRTY = localStorage.getItem(LS_DIRTY) === '1';
+let SYNC_P = null;
+let RESYNC = false;
+let LOADED = false;
 
 let demoUserLocked = localStorage.getItem('demo_locked') === 'true';
 if (demoUserLocked) {
@@ -390,15 +394,19 @@ const clone = o => JSON.parse(JSON.stringify(o));
 const nouvelId = () => 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 const modaleOuverte = () => !$('m-op').classList.contains('hidden') || !$('m-tpl').classList.contains('hidden') || !$('m-reg').classList.contains('hidden') || !$('m-mvt').classList.contains('hidden') || !$('m-liv').classList.contains('hidden');
 
-// Comparaison indépendante de l'ordre des clés
 const tri = v => Array.isArray(v) ? v.map(tri) : (v && typeof v === 'object') ? Object.keys(v).sort().reduce((a, k) => { a[k] = tri(v[k]); return a; }, {}) : v;
 const eg = (a, b) => JSON.stringify(tri(a)) === JSON.stringify(tri(b));
 const estObj = v => v && typeof v === 'object' && !Array.isArray(v);
 
-// Donne un identifiant unique à chaque opération / référence (ids "anciens" déterministes)
+function normaliserUsers(users){
+  const arr = Array.isArray(users) && users.length ? users : vide().users;
+  const order = { [KEVIN_ID]: 0, [PRESCILLIA_ID]: 1 };
+  return arr.slice().sort((a, b) => (order[a.id] ?? 99) - (order[b.id] ?? 99));
+}
+
 function assurerIds(d){
   if (!d || typeof d !== 'object') return d;
-  d.users = Array.isArray(d.users) ? d.users : [];
+  d.users = normaliserUsers(d.users);
   d.ops = Array.isArray(d.ops) ? d.ops : [];
   d.regles = Array.isArray(d.regles) ? d.regles : [];
   d.livrets = Array.isArray(d.livrets) ? d.livrets : [];
@@ -422,7 +430,6 @@ function persisterBase(){
   } catch(e) {}
 }
 
-// Fusion à 3 voies : base (dernier état commun), loc (mon état), rem (état du cloud)
 function fusionnerValeur(base, loc, rem){
   if (eg(loc, rem)) return loc;
   if (eg(loc, base)) return rem;
@@ -436,18 +443,16 @@ function fusionnerValeur(base, loc, rem){
       if (inL && inR) {
         out[k] = fusionnerValeur(b[k], loc[k], rem[k]);
       } else if (inL) {
-        // absent côté cloud : supprimé là-bas si je ne l'ai pas modifié
         if (inB && eg(b[k], loc[k])) return;
         out[k] = loc[k];
       } else if (inR) {
-        // absent chez moi : supprimé ici si le cloud ne l'a pas modifié
         if (inB && eg(b[k], rem[k])) return;
         out[k] = rem[k];
       }
     });
     return out;
   }
-  return loc; // même champ modifié des 2 côtés : ma version gagne
+  return loc;
 }
 
 function fusionnerListe(base, loc, rem){
@@ -463,11 +468,11 @@ function fusionnerListe(base, loc, rem){
     if (l && r) {
       out.push(fusionnerValeur(b, l, r));
     } else if (l) {
-      if (inB && eg(b, l)) return;   // supprimé dans le cloud, inchangé chez moi
-      out.push(l);                   // nouveau chez moi, ou modifié par moi
+      if (inB && eg(b, l)) return;
+      out.push(l);
     } else if (r) {
-      if (inB && eg(b, r)) return;   // supprimé chez moi, inchangé dans le cloud
-      out.push(r);                   // nouveau dans le cloud, ou modifié par l'autre
+      if (inB && eg(b, r)) return;
+      out.push(r);
     }
   });
   return out;
@@ -479,10 +484,10 @@ function fusionnerEtats(base, loc, rem){
   ['users', 'ops', 'regles', 'livrets', 'mvtLivrets'].forEach(k => {
     out[k] = fusionnerListe(base[k] || [], loc[k] || [], rem[k] || []);
   });
+  out.users = normaliserUsers(out.users);
   return out;
 }
 
-// Requête réseau avec délai maximum
 async function fetchT(url, opts = {}, ms = 15000){
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), ms);
@@ -510,7 +515,6 @@ async function lireCloud(token){
   return { existe, rev: 0, etat: null };
 }
 
-// Écriture conditionnelle : n'est acceptée que si la version cloud n'a pas bougé
 async function ecrireCloud(token, etat, revAttendue, existe){
   const entetes = {
     'apikey': SB_KEY,
@@ -536,7 +540,6 @@ async function ecrireCloud(token, etat, revAttendue, existe){
   return 'erreur';
 }
 
-// Une passe de synchronisation : lit le cloud, fusionne, écrit si besoin
 async function passeSynchro(){
   if (!navigator.onLine) return false;
   try {
@@ -549,7 +552,6 @@ async function passeSynchro(){
       const rem = cloud.etat;
       assurerIds(S);
 
-      // Rien à envoyer : on adopte simplement l'état du cloud
       if (!DIRTY) {
         if (rem) {
           const change = !eg(S, rem);
@@ -566,11 +568,10 @@ async function passeSynchro(){
         return true;
       }
 
-      // Modifications locales à envoyer : fusion avec le cloud puis écriture conditionnelle
       const loc = clone(S);
       const aEnvoyer = rem ? fusionnerEtats(BASE || {}, loc, rem) : loc;
       const r = await ecrireCloud(token, aEnvoyer, cloud.rev, cloud.existe);
-      if (r === 'conflit') continue;       // quelqu'un a écrit entre-temps : on relit et on refusionne
+      if (r === 'conflit') continue;
       if (r !== 'ok') return false;
 
       REV = cloud.rev + 1;
@@ -581,7 +582,6 @@ async function passeSynchro(){
         S = aEnvoyer;
         marquerSale(false);
       } else {
-        // l'utilisateur a modifié pendant l'envoi : on garde ses nouveautés et on renverra
         S = fusionnerEtats(loc, S, aEnvoyer);
         RESYNC = true;
       }
@@ -673,7 +673,6 @@ window.addEventListener('offline', () => {
 });
 
 async function verifierSession() {
-  // La sauvegarde locale n'est chargée qu'une seule fois (sinon elle écraserait l'état en mémoire)
   if (!LOADED) {
     LOADED = true;
     const localBackup = localStorage.getItem(LS_LOCAL);
@@ -713,17 +712,16 @@ async function gererSuccesSession(session) {
   if (email === 'admin@budget.local') {
     isAdmin = true;
     if (!demoUserLocked) {
-      U = '2899de9f-a408-419b-aee1-c5f26980f2b4';
+      U = KEVIN_ID;
     }
   } else if (email === 'prescillia@budget.local') {
     isAdmin = false;
-    U = 'e0e5c93a-8b81-432d-9481-9b6d85918ba0';
+    U = PRESCILLIA_ID;
   } else {
     seDeconnecter();
     return;
   }
   
-  // Chargement cloud immédiat puis rendu forcé direct
   await chargerCloud(false);
 }
 
@@ -777,7 +775,6 @@ async function chargerCloud(silencieux = false){
     return;
   }
   
-  // Fenêtre ouverte : on ne touche pas aux données (évite de modifier la mauvaise ligne)
   if (modaleOuverte()) {
     if (!silencieux) rendre();
     return;
@@ -793,7 +790,7 @@ async function chargerCloud(silencieux = false){
   }
   
   if (!isAdmin && !demoUserLocked) {
-    U = 'e0e5c93a-8b81-432d-9481-9b6d85918ba0';
+    U = PRESCILLIA_ID;
   }
   
   rendre();
@@ -877,8 +874,9 @@ function brut(uid, hingga, seulementNonCoche = false){
 }
 
 function commun(ym){
-  const p = S.users.map(u => -somme(brut(u.id, ym+'-31').filter(x => x.c && x.m < 0 && x.d.startsWith(ym))));
-  const e = (p[0] - p[1]) / 2, [a, b] = S.users.map(u => esc(u.nom)), tot = p[0] + p[1];
+  const users = normaliserUsers(S.users);
+  const p = users.map(u => -somme(brut(u.id, ym+'-31').filter(x => x.c && x.m < 0 && x.d.startsWith(ym))));
+  const e = (p[0] - p[1]) / 2, [a, b] = users.map(u => esc(u.nom)), tot = p[0] + p[1];
   const txt = tot === 0 ? 'Aucune charge commune ce mois-ci.' : Math.abs(e) < .005 ? `Charges équilibrées (${eur(tot)}).`
     : e > 0 ? `${b} doit ${eur(e)} à ${a}.` : `${a} doit ${eur(-e)} à ${b}.`;
   return {p, tot, e, txt};
@@ -886,13 +884,14 @@ function commun(ym){
 
 function projections(uid, hingga, seulementNonCoche = false){
   if (seulementNonCoche) return [];
+  const users = normaliserUsers(S.users);
   const n = new Date(), r = [];
   for (let i = 1; i <= 2; i++){
     const ym = iso(new Date(n.getFullYear(), n.getMonth()+i, 1)).slice(0,7), d = ym+'-12';
     if (d > hingga || S.ops.some(o => o.reg === ym)) continue;
     const c = commun(ym); if (Math.abs(c.e) < .005) continue;
-    const [du, cr] = c.e > 0 ? [1, 0] : [0, 1], a = Math.abs(c.e), debiteur = S.users[du].id === uid;
-    if (!debiteur && S.users[cr].id !== uid) continue;
+    const [du, cr] = c.e > 0 ? [1, 0] : [0, 1], a = Math.abs(c.e), debiteur = users[du].id === uid;
+    if (!debiteur && users[cr].id !== uid) continue;
     r.push({u:uid, d, l:'Règlement charges communes (projection)', m:debiteur ? -a : a, c:false, checked:false, att:false, proj:true, k:ym});
   }
   return r;
@@ -902,15 +901,12 @@ const mouvementsBanque = (uid, j) => brut(uid, j, true);
 const mouvementsTheoriques = (uid, j) => brut(uid, j, false).concat(projections(uid, j, false));
 
 const soldeActuelBanque = (uid, date) => usr(uid).init + somme(mouvementsBanque(uid, date));
-// Solde théorique et fin de mois estimé : comptent TOUTES les opérations (cochées ou non)
 const soldeTheoriqueActuel = (uid, date) => usr(uid).init + somme(mouvementsTheoriques(uid, date));
 const soldeTheoriqueFinMois = (uid, date) => usr(uid).init + somme(mouvementsTheoriques(uid, date));
 
 function mini(uid, ym){
   const [y, m] = ym.split('-').map(Number), fin = new Date(y, m, 0);
-  // Mois en cours : le Mini est calculé à partir d'aujourd'hui ; autres mois : à partir du 1er
   const deb = ym === today().slice(0,7) ? today() : iso(new Date(y, m-1, 1));
-  // Les opérations cochées (= en attente) sont ignorées pour le Mini
   const mv = mouvementsTheoriques(uid, iso(fin)).filter(x => !x.checked);
   let s = usr(uid).init + somme(mv.filter(x => x.d < deb)), r = {s, d:deb};
   for (let j = new Date(y, m-1, parseInt(deb.slice(8), 10)); j <= fin; j.setDate(j.getDate()+1)){
@@ -926,7 +922,6 @@ function mini(uid, ym){
   return r;
 }
 
-// Clé de ligne basée sur l'identifiant unique (et non plus sur la position dans la liste)
 const cle = x => x.opObj ? 'o' + x.opObj.id : 'r' + x.g.id + '|' + x.k;
 
 function toggleCheck(id, event) {
@@ -950,7 +945,6 @@ function toggleCheck(id, event) {
   rendre();
 }
 
-// Opérations en attente (cochées) : liste dans Options, la croix valide l'opération (= décoche)
 function rendreAttente(){
   const cont = $('liste-attente');
   if (!cont) return;
@@ -1018,9 +1012,9 @@ function rendre(){
     const activeUser = usr(U);
     $('seg').innerHTML = `<button class="user-btn active" style="cursor:default">${esc(activeUser.nom)}</button>`;
   } else if (isAdmin) {
-    $('seg').innerHTML = S.users.map(u => `<button class="user-btn ${u.id===U?'active':''}" onclick="U='${u.id}';rendre()">${esc(u.nom)}</button>`).join('');
+    $('seg').innerHTML = normaliserUsers(S.users).map(u => `<button class="user-btn ${u.id===U?'active':''}" onclick="U='${u.id}';rendre()">${esc(u.nom)}</button>`).join('');
   } else {
-    U = 'e0e5c93a-8b81-432d-9481-9b6d85918ba0';
+    U = PRESCILLIA_ID;
     const activeUser = usr(U);
     $('seg').innerHTML = `<button class="user-btn active" style="cursor:default">${esc(activeUser.nom)}</button>`;
   }
@@ -1049,6 +1043,7 @@ function synthese(t){
   const [y, m] = t.split('-').map(Number);
   const dateSuivObj = new Date(y, m, 1);
   const suiv = iso(dateSuivObj).slice(0,7);
+  const finMois = iso(new Date(y, m, 0));
 
   const moisEnCoursNom = new Date(y, m - 1, 1).toLocaleString('fr-FR', { month: 'long' });
   const moisSuivantNom = dateSuivObj.toLocaleString('fr-FR', { month: 'long' });
@@ -1057,7 +1052,7 @@ function synthese(t){
   
   $('apercu').innerHTML = box('Solde actuel (Banque)', soldeActuelBanque(U, t)) + 
                           box('Solde théorique', soldeTheoriqueActuel(U, t)) + 
-                          box('Fin de mois estimé', soldeTheoriqueFinMois(U, iso(new Date(y, m, 0))));
+                          box('Fin de mois estimé', soldeTheoriqueFinMois(U, finMois));
   
   const prev = (titreMois, nomMois, r) => {
     const valClass = r.s < 0 ? 'red' : 'green';
@@ -1069,7 +1064,8 @@ function synthese(t){
   
   $('prev').innerHTML = prev('Mois en cours', moisEnCoursNom, mini(U, t.slice(0,7))) + prev('Mois suivant', moisSuivantNom, mini(U, suiv));
   
-  $('dern').innerHTML = mouvementsTheoriques(U, t).sort((a, b) => b.d.localeCompare(a.d) || b.m - a.m).slice(0, 10).map(x => ligne(x, undefined, false)).join('') || '<p class="mu" style="text-align:center">Aucune opération</p>';
+  // Inclut les opérations du mois en cours jusqu'à la fin du mois (ex: règlement validé le 12)
+  $('dern').innerHTML = mouvementsTheoriques(U, finMois).sort((a, b) => b.d.localeCompare(a.d) || b.m - a.m).slice(0, 10).map(x => ligne(x, undefined, false)).join('') || '<p class="mu" style="text-align:center">Aucune opération</p>';
   
   const reg = S.ops.find(o => o.reg === M), b = $('eqBadge');
   b.textContent = reg ? 'Validé' : 'Détails / Règlement'; b.className = 'badge ' + (reg ? 'badge-success' : 'badge-warning');
@@ -1078,7 +1074,6 @@ function synthese(t){
 
 function detail(){
   $('mois').value = M;
-  // Les opérations cochées (= en attente) ne comptent pas dans le solde glissant
   const tous = mouvementsTheoriques(U, M+'-31'), avant = usr(U).init + somme(tous.filter(x => x.d < M+'-01' && !x.checked));
   let s = avant;
   
@@ -1267,7 +1262,6 @@ function enregistrer(){
   sauver(); fermer('m-op'); rendre();
 }
 
-// Accepte soit un identifiant (texte), soit une position (nombre) pour rester compatible
 function supprimer(i){ 
   const idx = typeof i === 'number' ? i : S.ops.findIndex(o => o.id === i);
   if (idx < 0 || !S.ops[idx]) return msg("Opération introuvable (déjà supprimée ?).");
@@ -1290,7 +1284,6 @@ function retirer(id){
   sauver(); rendre();
 }
 
-// Position actuelle de la référence ouverte dans la fenêtre (retrouvée par son identifiant)
 const etIdx = () => ET === -1 ? -1 : S.regles.findIndex(g => g.id === ETID);
 
 function ouvrirTpl(idx){
@@ -1387,14 +1380,15 @@ function ouvrirReg(ym){
 }
 
 function validerReg(){
+  const users = normaliserUsers(S.users);
   const c = commun(RM), d = $('r-d').value; if (!d) return;
   S.ops = S.ops.filter(o => o.reg !== RM);
   if (Math.abs(c.e) >= .005){
     const [du, cr] = c.e > 0 ? [1, 0] : [0, 1], a = Math.abs(c.e);
-    // Identifiants fixes : si les 2 utilisateurs valident en même temps, pas de doublon
-    S.ops.push({id:'reg-'+RM+'-'+S.users[du].id, u:S.users[du].id, l:'Règlement charges', m:-a, d, c:false, checked:false, reg:RM});
-    S.ops.push({id:'reg-'+RM+'-'+S.users[cr].id, u:S.users[cr].id, l:'Règlement charges', m:a, d, c:false, checked:false, reg:RM});
+    S.ops.push({id:'reg-'+RM+'-'+users[du].id, u:users[du].id, l:'Règlement charges', m:-a, d, c:false, checked:false, reg:RM});
+    S.ops.push({id:'reg-'+RM+'-'+users[cr].id, u:users[cr].id, l:'Règlement charges', m:a, d, c:false, checked:false, reg:RM});
   }
+  M = d.slice(0,7);
   sauver(); fermer('m-reg'); rendre();
 }
 function annulerReg(){ S.ops = S.ops.filter(o => o.reg !== RM); sauver(); fermer('m-reg'); rendre(); }
@@ -1433,15 +1427,12 @@ function importerJSON(txt){
   let d; try { d = JSON.parse(txt); } catch(e) { return msg('JSON illisible.'); }
   
   const ops = d.ops || [];
-  const users = d.users || [
-    {id:'2899de9f-a408-419b-aee1-c5f26980f2b4',nom:'Kévin',init:0},
-    {id:'e0e5c93a-8b81-432d-9481-9b6d85918ba0',nom:'Prescillia',init:0}
-  ];
+  const users = normaliserUsers(d.users || vide().users);
   const regles = d.regles || [];
 
   if (Array.isArray(users) && Array.isArray(ops) && Array.isArray(regles)){
     S = assurerIds({ users, ops, regles, livrets: d.livrets || [], mvtLivrets: d.mvtLivrets || [] });
-    U = S.users[0] ? S.users[0].id : '2899de9f-a408-419b-aee1-c5f26980f2b4';
+    U = S.users[0] ? S.users[0].id : KEVIN_ID;
     sauver();
     rendre();
     return msg('Sauvegarde JSON restaurée et synchronisée avec succès !');
@@ -1464,7 +1455,6 @@ function basculerLivret(id, ouvert){
   if (ouvert) OUV[id] = 1; else delete OUV[id];
 }
 
-// Crée / met à jour l'opération miroir sur le compte du propriétaire (crédit livret = débit compte)
 function synchroniserMiroir(mv, l){
   const libelle = 'Épargne – ' + l.nom + (mv.l ? ' (' + mv.l + ')' : '');
   const donnees = { u: l.u, l: libelle, m: -mv.m, d: mv.d, c: false };
@@ -1542,7 +1532,6 @@ function enregistrerLivret(){
     if (!l) return msg("Ce livret n'existe plus (supprimé entre-temps).");
     if (!peutLivret(l)) return msg("Modification interdite.");
     l.nom = nom; l.u = u; l.init = init;
-    // propriétaire ou nom modifié : on met à jour les opérations et leurs reports sur le compte
     S.mvtLivrets.filter(v => v.liv === l.id).forEach(v => { v.u = l.u; synchroniserMiroir(v, l); });
   }
   sauver(); fermer('m-liv'); rendre();
